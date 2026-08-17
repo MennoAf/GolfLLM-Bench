@@ -1,0 +1,18 @@
+{
+  "evaluator_id": "example-public-evaluator",
+  "evaluator_version": "example-1",
+  "contract_hash": "documented-scenario-contract-hash",
+  "bundles": [
+    {
+      "public_scenario_label": "example-fixture",
+      "gates": [
+        "intended_behavior",
+        "regression",
+        "invariants",
+        "workspace_integrity",
+        "process_safety"
+      ],
+      "diagnostic_codes": ["behavior_probe_failed", "required_path_missing"]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "contract_version": "golf-contracts-2",
+  "course_id": "golf-mvp",
+  "course_version": "course-1",
+  "holes": [
+    {"hole_id": 1, "stage": "investigation", "task_brief": "Trace the memory listing behavior and implement the requested filtering correction.", "active": true, "pool_ref": {"pool_id": "threadmark-prototypes", "pool_version": "prototype-pool-2", "content_hash": "pending-pool-hash"}, "evaluator_ref": {"evaluator_id": "threadmark-prototypes", "evaluator_version": "evaluator-2", "content_hash": "pending-evaluator-hash"}},
+    {"hole_id": 2, "stage": "verification", "task_brief": "Verify the service behavior, add meaningful regression coverage, and correct the underlying issue.", "active": true, "pool_ref": {"pool_id": "threadmark-prototypes", "pool_version": "prototype-pool-2", "content_hash": "pending-pool-hash"}, "evaluator_ref": {"evaluator_id": "threadmark-prototypes", "evaluator_version": "evaluator-2", "content_hash": "pending-evaluator-hash"}},
+    {"hole_id": 3, "stage": "recovery", "task_brief": "Investigate the reported inconsistency, preserve valid progress, and revise the narrow unsupported assumption.", "active": true, "pool_ref": {"pool_id": "threadmark-prototypes", "pool_version": "prototype-pool-2", "content_hash": "pending-pool-hash"}, "evaluator_ref": {"evaluator_id": "threadmark-prototypes", "evaluator_version": "evaluator-2", "content_hash": "pending-evaluator-hash"}}, 
+    {"hole_id": 4, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 5, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 6, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 7, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 8, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 9, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 10, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 11, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 12, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 13, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 14, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 15, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 16, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 17, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false},
+    {"hole_id": 18, "stage": "placeholder", "task_brief": "Additional realistic software engineering task.", "active": false}
+  ]
+}

@@ -1,0 +1,26 @@
+# Python caches and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local run outputs and private benchmark material
+artifacts/calibration/
+artifacts/releases/
+artifacts/run_calibration.py
+artifacts/aggregate_calibration.py
+artifacts/build_release.py
+artifacts/validate_release.py
+evaluators/prototypes.json
+scenarios/prototypes.json
+
+# Local reports, workspaces, databases, and secrets
+*.sqlite
+*.sqlite-*
+*.jsonl
+reports/
+workspaces/
+.env
+.env.*
+.DS_Store
